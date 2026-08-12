@@ -1,17 +1,17 @@
-<svg width="1400" height="360" viewBox="0 0 1400 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1600" height="420" viewBox="0 0 1600 420" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1400" y2="360" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0D1117"/>
-      <stop offset="0.55" stop-color="#111827"/>
-      <stop offset="1" stop-color="#0B1220"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#081018"/>
+      <stop offset="0.55" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#06121B"/>
     </linearGradient>
-    <linearGradient id="accent" x1="250" y1="70" x2="1130" y2="310" gradientUnits="userSpaceOnUse">
+    <linearGradient id="accent" x1="100" y1="80" x2="1490" y2="330" gradientUnits="userSpaceOnUse">
       <stop stop-color="#2F81F7"/>
-      <stop offset="0.48" stop-color="#00D4C8"/>
-      <stop offset="1" stop-color="#8B5CF6"/>
+      <stop offset="0.5" stop-color="#00C2A8"/>
+      <stop offset="1" stop-color="#58A6FF"/>
     </linearGradient>
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feGaussianBlur stdDeviation="10" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -19,35 +19,61 @@
     </filter>
   </defs>
 
-  <rect width="1400" height="360" rx="26" fill="url(#bg)"/>
+  <rect x="8" y="8" width="1584" height="404" rx="28" fill="url(#bg)" stroke="#1F2937"/>
 
-  <g opacity="0.16">
-    <path d="M0 70H1400M0 140H1400M0 210H1400M0 280H1400" stroke="#58A6FF"/>
-    <path d="M100 0V360M220 0V360M340 0V360M460 0V360M580 0V360M700 0V360M820 0V360M940 0V360M1060 0V360M1180 0V360M1300 0V360" stroke="#58A6FF"/>
+  <g opacity="0.10">
+    <path d="M90 84H1510" stroke="#58A6FF"/>
+    <path d="M90 142H1510" stroke="#58A6FF"/>
+    <path d="M90 200H1510" stroke="#58A6FF"/>
+    <path d="M90 258H1510" stroke="#58A6FF"/>
+    <path d="M90 316H1510" stroke="#58A6FF"/>
+    <path d="M170 52V370" stroke="#58A6FF"/>
+    <path d="M290 52V370" stroke="#58A6FF"/>
+    <path d="M410 52V370" stroke="#58A6FF"/>
+    <path d="M530 52V370" stroke="#58A6FF"/>
+    <path d="M650 52V370" stroke="#58A6FF"/>
+    <path d="M770 52V370" stroke="#58A6FF"/>
+    <path d="M890 52V370" stroke="#58A6FF"/>
+    <path d="M1010 52V370" stroke="#58A6FF"/>
+    <path d="M1130 52V370" stroke="#58A6FF"/>
+    <path d="M1250 52V370" stroke="#58A6FF"/>
+    <path d="M1370 52V370" stroke="#58A6FF"/>
   </g>
 
-  <g opacity="0.55">
-    <circle cx="1110" cy="76" r="4" fill="#00D4C8"/>
-    <circle cx="1180" cy="116" r="4" fill="#8B5CF6"/>
-    <circle cx="1245" cy="79" r="4" fill="#2F81F7"/>
-    <path d="M1110 76L1180 116L1245 79" stroke="url(#accent)" stroke-width="2"/>
-    <path d="M1180 116L1270 170" stroke="url(#accent)" stroke-width="2"/>
-    <circle cx="1270" cy="170" r="4" fill="#00D4C8"/>
+  <g opacity="0.72">
+    <path d="M1070 118L1148 150L1240 111L1334 160L1450 132" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="1070" cy="118" r="6" fill="#2F81F7" filter="url(#glow)"/>
+    <circle cx="1148" cy="150" r="6" fill="#00C2A8" filter="url(#glow)"/>
+    <circle cx="1240" cy="111" r="6" fill="#58A6FF" filter="url(#glow)"/>
+    <circle cx="1334" cy="160" r="6" fill="#2F81F7" filter="url(#glow)"/>
+    <circle cx="1450" cy="132" r="6" fill="#00C2A8" filter="url(#glow)"/>
   </g>
 
-  <rect x="88" y="72" width="9" height="216" rx="4.5" fill="url(#accent)" filter="url(#glow)"/>
+  <rect x="98" y="88" width="11" height="248" rx="5.5" fill="url(#accent)" filter="url(#glow)"/>
 
-  <text x="135" y="150" fill="#F0F6FC" font-size="68" font-weight="700"
-        font-family="Segoe UI, Inter, Arial, sans-serif">bifrost0x</text>
-  <text x="139" y="201" fill="#8B949E" font-size="28" font-weight="500"
-        font-family="Segoe UI, Inter, Arial, sans-serif">Security Architecture  |  Incident Response  |  Detection Engineering</text>
-  <text x="139" y="250" fill="#C9D1D9" font-size="23" font-weight="400"
-        font-family="Segoe UI, Inter, Arial, sans-serif">Microsoft Sentinel  •  Defender XDR  •  KQL  •  Open Source  •  Self-Hosted Security</text>
+  <text x="144" y="154" fill="#F0F6FC" font-size="78" font-weight="700" font-family="Inter, Segoe UI, Arial, sans-serif">bifrost0x</text>
+  <text x="146" y="206" fill="#8B949E" font-size="29" font-weight="500" font-family="Inter, Segoe UI, Arial, sans-serif">Open Source  /  Homelab  /  Self-Hosted  /  Security</text>
+  <text x="146" y="252" fill="#C9D1D9" font-size="24" font-weight="400" font-family="Inter, Segoe UI, Arial, sans-serif">Building useful software, owning the stack and sharing what works.</text>
 
-  <g transform="translate(1088,232)">
-    <rect width="212" height="58" rx="29" fill="#161B22" stroke="#30363D"/>
-    <circle cx="34" cy="29" r="10" fill="#3FB950"/>
-    <text x="58" y="37" fill="#C9D1D9" font-size="21" font-weight="600"
-          font-family="Segoe UI, Inter, Arial, sans-serif">build. harden. share.</text>
+  <g transform="translate(146,288)">
+    <rect width="178" height="46" rx="23" fill="#101826" stroke="#23314A"/>
+    <circle cx="22" cy="23" r="6" fill="#3FB950"/>
+    <text x="38" y="29" fill="#C9D1D9" font-size="18" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">build</text>
+    <text x="82" y="29" fill="#8B949E" font-size="18" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">/</text>
+    <text x="96" y="29" fill="#C9D1D9" font-size="18" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">self-host</text>
+  </g>
+
+  <g transform="translate(342,288)">
+    <rect width="170" height="46" rx="23" fill="#101826" stroke="#23314A"/>
+    <text x="26" y="29" fill="#C9D1D9" font-size="18" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">harden</text>
+    <text x="88" y="29" fill="#8B949E" font-size="18" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">/</text>
+    <text x="102" y="29" fill="#C9D1D9" font-size="18" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">share</text>
+  </g>
+
+  <g transform="translate(1052,226)">
+    <rect width="400" height="116" rx="22" fill="#0E1825" stroke="#22304A"/>
+    <text x="28" y="34" fill="#8B949E" font-size="15" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">CURRENT FOCUS</text>
+    <text x="28" y="66" fill="#F0F6FC" font-size="24" font-weight="700" font-family="Inter, Segoe UI, Arial, sans-serif">Open tools for real infrastructure</text>
+    <text x="28" y="91" fill="#C9D1D9" font-size="16" font-weight="400" font-family="Inter, Segoe UI, Arial, sans-serif">Homelab-friendly, self-hosted and practical.</text>
   </g>
 </svg>
