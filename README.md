@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://graewer.com"><img src="https://img.shields.io/badge/Website-graewer.com-111827?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Website"></a>
   <a href="https://www.linkedin.com/in/mgraewer/"><img src="https://img.shields.io/badge/LinkedIn-mgraewer-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/bifrost0x/webssh"><img src="https://img.shields.io/badge/WebSSH-Open%20Source%20Project-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="WebSSH open source project"></a>
+  <a href="https://github.com/bifrost0x/webssh"><img src="https://img.shields.io/badge/Featured-WebSSH-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Featured project WebSSH"></a>
   <a href="https://buymeacoffee.com/bifrost0x"><img src="https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Support"></a>
 </p>
 
@@ -13,53 +13,8 @@
 
 <p align="center">
   I build practical software for <strong>homelabs</strong>, <strong>self-hosted environments</strong> and people who actually run systems.<br>
-  The goal is simple: useful tools, clean UX, strong defaults and full ownership of the stack.
+  Useful tools, clean UX, strong defaults and full ownership of the stack.
 </p>
-
----
-
-## What I build
-
-<table>
-<tr>
-<td width="33.33%" valign="top">
-
-### Open source
-
-Software that is understandable, maintainable and useful outside of a demo.
-
-- practical features
-- transparent behavior
-- documentation that helps
-- no unnecessary lock-in
-
-</td>
-<td width="33.33%" valign="top">
-
-### Homelab
-
-Tools and workflows for infrastructure you actually own and operate.
-
-- self-hosted services
-- Docker and Linux
-- backup and recovery
-- automation and observability
-
-</td>
-<td width="33.33%" valign="top">
-
-### Security-minded
-
-Security is part of the engineering, not the entire identity of the project.
-
-- strong defaults
-- clear trust boundaries
-- authentication and auditability
-- safe operational workflows
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -106,9 +61,9 @@ WebSSH brings terminal access, file management and everyday administration into 
 - self-hosted ownership
 - strong admin UX
 - recoverability
-- security-minded defaults
+- clear trust boundaries
+- operational clarity
 - reproducible delivery
-- no telemetry
 
 </td>
 </tr>
@@ -116,39 +71,76 @@ WebSSH brings terminal access, file management and everyday administration into 
 
 <p align="center">
   <a href="https://github.com/bifrost0x/webssh/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-2ea043?style=flat-square" alt="MIT License"></a>
-  <a href="https://github.com/bifrost0x/webssh"><img src="https://img.shields.io/badge/Deployment-Self--Hosted-1F6FEB?style=flat-square&logo=serverfault&logoColor=white" alt="Self-hosted"></a>
+  <a href="https://github.com/bifrost0x/webssh"><img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
   <a href="https://github.com/bifrost0x/webssh/pkgs/container/webssh"><img src="https://img.shields.io/badge/Container-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker container"></a>
-  <a href="https://github.com/bifrost0x/webssh"><img src="https://img.shields.io/badge/Telemetry-None-111827?style=flat-square" alt="No telemetry"></a>
+  <a href="https://github.com/bifrost0x/webssh"><img src="https://img.shields.io/badge/Deployment-Self--Hosted-1F6FEB?style=flat-square" alt="Self-hosted deployment"></a>
 </p>
 
 ---
 
-## Selected work
+## How I build
+
+<table>
+<tr>
+<td width="33.33%" valign="top">
+
+### Open source
+
+Software should be useful beyond a demo and understandable beyond its author.
+
+- practical features
+- transparent behavior
+- maintainable code
+- documentation that helps
+
+</td>
+<td width="33.33%" valign="top">
+
+### Homelab
+
+I like infrastructure you can run, inspect, break, fix and fully own.
+
+- self-hosted services
+- Docker and Linux
+- backup and recovery
+- automation and observability
+
+</td>
+<td width="33.33%" valign="top">
+
+### Engineering mindset
+
+My security background shapes how I build without turning every project into a security product.
+
+- strong defaults
+- clear trust boundaries
+- authentication and auditability
+- safe operational workflows
+
+</td>
+</tr>
+</table>
+
+---
+
+## Selected upstream work
+
+My professional security background also shows up in selected contributions to the official [`Azure/Azure-Sentinel`](https://github.com/Azure/Azure-Sentinel) repository.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Current focus
+### [AI agent configuration drift](https://github.com/Azure/Azure-Sentinel/pull/14702)
 
-Right now I am mostly working on:
-
-- growing and polishing **WebSSH**
-- better **self-hosted admin tooling**
-- practical **homelab workflows**
-- automation around Docker and Linux
-- making complex operations feel simpler
+Four hunting queries for security-relevant changes to AI agents, including instruction changes, MCP servers, ownership and sharing scope.
 
 </td>
 <td width="50%" valign="top">
 
-### Upstream contributions
+### [Sentinel Training Lab onboarding](https://github.com/Azure/Azure-Sentinel/pull/14678)
 
-My professional security background still shows up in selected upstream work.
-
-- [`Azure/Azure-Sentinel` contributions](https://github.com/Azure/Azure-Sentinel/pulls?q=is%3Apr+author%3Abifrost0x)
-- [`PR #14702`](https://github.com/Azure/Azure-Sentinel/pull/14702) - AI agent configuration drift hunting queries
-- [`PR #14678`](https://github.com/Azure/Azure-Sentinel/pull/14678) - Training Lab identity onboarding automation
+An idempotent Azure Cloud Shell workflow for managed identity creation and Microsoft Graph permission setup.
 
 </td>
 </tr>
@@ -162,11 +154,10 @@ My professional security background still shows up in selected upstream work.
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/CodeQL-181717?style=flat-square&logo=github&logoColor=white" alt="CodeQL">
   <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale">
   <img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox">
-  <img src="https://img.shields.io/badge/Self--Hosted-2ea043?style=flat-square&logo=serverfault&logoColor=white" alt="Self-hosted">
 </p>
 
 <p align="center">
