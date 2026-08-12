@@ -85,7 +85,10 @@ The goal is simple: keep control of your infrastructure while making day-to-day 
 </table>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=bifrost0x&repo=webssh&theme=transparent&hide_border=true" alt="WebSSH repository card">
+  <a href="https://github.com/bifrost0x/webssh/stargazers"><img src="https://img.shields.io/github/stars/bifrost0x/webssh?style=flat-square&logo=github&label=stars" alt="WebSSH stars"></a>
+  <a href="https://github.com/bifrost0x/webssh/forks"><img src="https://img.shields.io/github/forks/bifrost0x/webssh?style=flat-square&logo=github&label=forks" alt="WebSSH forks"></a>
+  <a href="https://github.com/bifrost0x/webssh/blob/main/LICENSE"><img src="https://img.shields.io/github/license/bifrost0x/webssh?style=flat-square" alt="WebSSH license"></a>
+  <a href="https://github.com/bifrost0x/webssh/commits/main"><img src="https://img.shields.io/github/last-commit/bifrost0x/webssh?style=flat-square&label=last%20commit" alt="WebSSH last commit"></a>
 </p>
 
 ---
@@ -160,13 +163,9 @@ I also contribute upstream to the official [`Azure/Azure-Sentinel`](https://gith
 
 ---
 
-## GitHub activity
+## Around GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=bifrost0x&show_icons=true&hide_title=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub stats">
-  <img height="170" src="https://streak-stats.demolab.com?user=bifrost0x&hide_border=true&theme=transparent" alt="GitHub streak">
-</p>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bifrost0x&layout=compact&hide_border=true&theme=transparent" alt="Top languages">
+  <a href="https://github.com/bifrost0x?tab=repositories"><img src="https://img.shields.io/badge/Explore-my%20repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"></a>
+  <a href="https://github.com/bifrost0x/webssh/discussions"><img src="https://img.shields.io/badge/Join-WebSSH%20Discussions-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="WebSSH discussions"></a>
 </p>
