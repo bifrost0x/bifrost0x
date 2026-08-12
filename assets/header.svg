@@ -1,14 +1,13 @@
-<svg width="1600" height="420" viewBox="0 0 1600 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1600" height="400" viewBox="0 0 1600 400" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="420" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#081018"/>
-      <stop offset="0.55" stop-color="#0D1117"/>
-      <stop offset="1" stop-color="#06121B"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B0F16"/>
+      <stop offset="0.58" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#09141E"/>
     </linearGradient>
-    <linearGradient id="accent" x1="100" y1="80" x2="1490" y2="330" gradientUnits="userSpaceOnUse">
+    <linearGradient id="accent" x1="110" y1="80" x2="720" y2="330" gradientUnits="userSpaceOnUse">
       <stop stop-color="#2F81F7"/>
-      <stop offset="0.5" stop-color="#00C2A8"/>
-      <stop offset="1" stop-color="#58A6FF"/>
+      <stop offset="1" stop-color="#00C2A8"/>
     </linearGradient>
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="10" result="blur"/>
@@ -19,61 +18,53 @@
     </filter>
   </defs>
 
-  <rect x="8" y="8" width="1584" height="404" rx="28" fill="url(#bg)" stroke="#1F2937"/>
+  <rect x="8" y="8" width="1584" height="384" rx="28" fill="url(#bg)" stroke="#1F2937"/>
 
-  <g opacity="0.10">
-    <path d="M90 84H1510" stroke="#58A6FF"/>
-    <path d="M90 142H1510" stroke="#58A6FF"/>
-    <path d="M90 200H1510" stroke="#58A6FF"/>
-    <path d="M90 258H1510" stroke="#58A6FF"/>
-    <path d="M90 316H1510" stroke="#58A6FF"/>
-    <path d="M170 52V370" stroke="#58A6FF"/>
-    <path d="M290 52V370" stroke="#58A6FF"/>
-    <path d="M410 52V370" stroke="#58A6FF"/>
-    <path d="M530 52V370" stroke="#58A6FF"/>
-    <path d="M650 52V370" stroke="#58A6FF"/>
-    <path d="M770 52V370" stroke="#58A6FF"/>
-    <path d="M890 52V370" stroke="#58A6FF"/>
-    <path d="M1010 52V370" stroke="#58A6FF"/>
-    <path d="M1130 52V370" stroke="#58A6FF"/>
-    <path d="M1250 52V370" stroke="#58A6FF"/>
-    <path d="M1370 52V370" stroke="#58A6FF"/>
+  <g opacity="0.07">
+    <path d="M90 82H1510M90 140H1510M90 198H1510M90 256H1510M90 314H1510" stroke="#58A6FF"/>
+    <path d="M170 48V352M290 48V352M410 48V352M530 48V352M650 48V352M770 48V352M890 48V352M1010 48V352M1130 48V352M1250 48V352M1370 48V352" stroke="#58A6FF"/>
   </g>
 
-  <g opacity="0.72">
-    <path d="M1070 118L1148 150L1240 111L1334 160L1450 132" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="1070" cy="118" r="6" fill="#2F81F7" filter="url(#glow)"/>
-    <circle cx="1148" cy="150" r="6" fill="#00C2A8" filter="url(#glow)"/>
-    <circle cx="1240" cy="111" r="6" fill="#58A6FF" filter="url(#glow)"/>
-    <circle cx="1334" cy="160" r="6" fill="#2F81F7" filter="url(#glow)"/>
-    <circle cx="1450" cy="132" r="6" fill="#00C2A8" filter="url(#glow)"/>
+  <rect x="98" y="80" width="11" height="240" rx="5.5" fill="url(#accent)" filter="url(#glow)"/>
+
+  <text x="145" y="145" fill="#F0F6FC" font-size="78" font-weight="700" font-family="Inter, Segoe UI, Arial, sans-serif">bifrost0x</text>
+  <text x="146" y="197" fill="#8B949E" font-size="29" font-weight="500" font-family="Inter, Segoe UI, Arial, sans-serif">Open Source / Homelab / Self-Hosted Tools</text>
+  <text x="146" y="241" fill="#C9D1D9" font-size="23" font-weight="400" font-family="Inter, Segoe UI, Arial, sans-serif">Useful software for people who run their own infrastructure.</text>
+
+  <g transform="translate(146,274)">
+    <rect width="138" height="42" rx="21" fill="#111927" stroke="#23314A"/>
+    <text x="23" y="27" fill="#C9D1D9" font-size="17" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">open source</text>
+  </g>
+  <g transform="translate(296,274)">
+    <rect width="114" height="42" rx="21" fill="#111927" stroke="#23314A"/>
+    <text x="25" y="27" fill="#C9D1D9" font-size="17" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">homelab</text>
+  </g>
+  <g transform="translate(424,274)">
+    <rect width="130" height="42" rx="21" fill="#111927" stroke="#23314A"/>
+    <text x="23" y="27" fill="#C9D1D9" font-size="17" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">self-hosted</text>
+  </g>
+  <g transform="translate(568,274)">
+    <rect width="126" height="42" rx="21" fill="#111927" stroke="#23314A"/>
+    <text x="25" y="27" fill="#C9D1D9" font-size="17" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">automation</text>
   </g>
 
-  <rect x="98" y="88" width="11" height="248" rx="5.5" fill="url(#accent)" filter="url(#glow)"/>
+  <g transform="translate(1010,82)">
+    <rect width="470" height="236" rx="22" fill="#0E1825" stroke="#22304A"/>
+    <circle cx="28" cy="26" r="5.5" fill="#F85149"/>
+    <circle cx="48" cy="26" r="5.5" fill="#F2CC60"/>
+    <circle cx="68" cy="26" r="5.5" fill="#3FB950"/>
+    <text x="92" y="32" fill="#8B949E" font-size="16" font-weight="600" font-family="JetBrains Mono, Consolas, monospace">profile.sh</text>
 
-  <text x="144" y="154" fill="#F0F6FC" font-size="78" font-weight="700" font-family="Inter, Segoe UI, Arial, sans-serif">bifrost0x</text>
-  <text x="146" y="206" fill="#8B949E" font-size="29" font-weight="500" font-family="Inter, Segoe UI, Arial, sans-serif">Open Source  /  Homelab  /  Self-Hosted  /  Security</text>
-  <text x="146" y="252" fill="#C9D1D9" font-size="24" font-weight="400" font-family="Inter, Segoe UI, Arial, sans-serif">Building useful software, owning the stack and sharing what works.</text>
+    <text x="28" y="76" fill="#58A6FF" font-size="18" font-weight="600" font-family="JetBrains Mono, Consolas, monospace">$</text>
+    <text x="50" y="76" fill="#F0F6FC" font-size="18" font-weight="500" font-family="JetBrains Mono, Consolas, monospace">whoami</text>
+    <text x="50" y="102" fill="#C9D1D9" font-size="17" font-weight="500" font-family="JetBrains Mono, Consolas, monospace">bifrost0x</text>
 
-  <g transform="translate(146,288)">
-    <rect width="178" height="46" rx="23" fill="#101826" stroke="#23314A"/>
-    <circle cx="22" cy="23" r="6" fill="#3FB950"/>
-    <text x="38" y="29" fill="#C9D1D9" font-size="18" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">build</text>
-    <text x="82" y="29" fill="#8B949E" font-size="18" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">/</text>
-    <text x="96" y="29" fill="#C9D1D9" font-size="18" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">self-host</text>
-  </g>
+    <text x="28" y="140" fill="#58A6FF" font-size="18" font-weight="600" font-family="JetBrains Mono, Consolas, monospace">$</text>
+    <text x="50" y="140" fill="#F0F6FC" font-size="18" font-weight="500" font-family="JetBrains Mono, Consolas, monospace">focus</text>
+    <text x="50" y="166" fill="#C9D1D9" font-size="17" font-weight="500" font-family="JetBrains Mono, Consolas, monospace">open source / homelab / self-hosted</text>
 
-  <g transform="translate(342,288)">
-    <rect width="170" height="46" rx="23" fill="#101826" stroke="#23314A"/>
-    <text x="26" y="29" fill="#C9D1D9" font-size="18" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">harden</text>
-    <text x="88" y="29" fill="#8B949E" font-size="18" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">/</text>
-    <text x="102" y="29" fill="#C9D1D9" font-size="18" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">share</text>
-  </g>
-
-  <g transform="translate(1052,226)">
-    <rect width="400" height="116" rx="22" fill="#0E1825" stroke="#22304A"/>
-    <text x="28" y="34" fill="#8B949E" font-size="15" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">CURRENT FOCUS</text>
-    <text x="28" y="66" fill="#F0F6FC" font-size="24" font-weight="700" font-family="Inter, Segoe UI, Arial, sans-serif">Open tools for real infrastructure</text>
-    <text x="28" y="91" fill="#C9D1D9" font-size="16" font-weight="400" font-family="Inter, Segoe UI, Arial, sans-serif">Homelab-friendly, self-hosted and practical.</text>
+    <text x="28" y="204" fill="#58A6FF" font-size="18" font-weight="600" font-family="JetBrains Mono, Consolas, monospace">$</text>
+    <text x="50" y="204" fill="#F0F6FC" font-size="18" font-weight="500" font-family="JetBrains Mono, Consolas, monospace">stack</text>
+    <text x="50" y="230" fill="#C9D1D9" font-size="17" font-weight="500" font-family="JetBrains Mono, Consolas, monospace">python / docker / linux / tailscale</text>
   </g>
 </svg>
