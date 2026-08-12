@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://graewer.com"><img src="https://img.shields.io/badge/Website-graewer.com-111827?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Website"></a>
   <a href="https://www.linkedin.com/in/mgraewer/"><img src="https://img.shields.io/badge/LinkedIn-mgraewer-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/bifrost0x/webssh"><img src="https://img.shields.io/github/stars/bifrost0x/webssh?style=for-the-badge&logo=github&label=WebSSH%20Stars" alt="WebSSH stars"></a>
+  <a href="https://github.com/bifrost0x/webssh"><img src="https://img.shields.io/badge/WebSSH-Open%20Source%20Project-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="WebSSH open source project"></a>
   <a href="https://buymeacoffee.com/bifrost0x"><img src="https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Support"></a>
 </p>
 
@@ -14,12 +14,6 @@
 <p align="center">
   I build practical software for <strong>homelabs</strong>, <strong>self-hosted environments</strong> and people who actually run systems.<br>
   The goal is simple: useful tools, clean UX, strong defaults and full ownership of the stack.
-</p>
-
-<p align="center">
-  <a href="https://github.com/bifrost0x?tab=followers"><img src="https://img.shields.io/github/followers/bifrost0x?label=Followers&style=flat-square" alt="Followers"></a>
-  <a href="https://github.com/bifrost0x/webssh/forks"><img src="https://img.shields.io/github/forks/bifrost0x/webssh?label=WebSSH%20Forks&style=flat-square" alt="WebSSH forks"></a>
-  <a href="https://github.com/Azure/Azure-Sentinel/pulls?q=is%3Apr+author%3Abifrost0x"><img src="https://img.shields.io/badge/Upstream-Contributor-1F6FEB?style=flat-square&logo=github" alt="Upstream contributor"></a>
 </p>
 
 ---
@@ -121,10 +115,10 @@ WebSSH brings terminal access, file management and everyday administration into 
 </table>
 
 <p align="center">
-  <a href="https://github.com/bifrost0x/webssh/stargazers"><img src="https://img.shields.io/github/stars/bifrost0x/webssh?style=flat-square&logo=github&label=stars" alt="WebSSH stars"></a>
-  <a href="https://github.com/bifrost0x/webssh/forks"><img src="https://img.shields.io/github/forks/bifrost0x/webssh?style=flat-square&logo=github&label=forks" alt="WebSSH forks"></a>
-  <a href="https://github.com/bifrost0x/webssh/blob/main/LICENSE"><img src="https://img.shields.io/github/license/bifrost0x/webssh?style=flat-square" alt="WebSSH license"></a>
-  <a href="https://github.com/bifrost0x/webssh/commits/main"><img src="https://img.shields.io/github/last-commit/bifrost0x/webssh?style=flat-square&label=last%20commit" alt="WebSSH last commit"></a>
+  <a href="https://github.com/bifrost0x/webssh/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-2ea043?style=flat-square" alt="MIT License"></a>
+  <a href="https://github.com/bifrost0x/webssh"><img src="https://img.shields.io/badge/Deployment-Self--Hosted-1F6FEB?style=flat-square&logo=serverfault&logoColor=white" alt="Self-hosted"></a>
+  <a href="https://github.com/bifrost0x/webssh/pkgs/container/webssh"><img src="https://img.shields.io/badge/Container-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker container"></a>
+  <a href="https://github.com/bifrost0x/webssh"><img src="https://img.shields.io/badge/Telemetry-None-111827?style=flat-square" alt="No telemetry"></a>
 </p>
 
 ---
