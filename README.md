@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="bifrost0x - Open Source, Homelab, Self-Hosted and Security">
+  <img src="./assets/header.svg" width="100%" alt="bifrost0x - Open Source, Homelab and Self-Hosted Tools">
 </p>
 
 <p align="center">
@@ -9,24 +9,63 @@
   <a href="https://buymeacoffee.com/bifrost0x"><img src="https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Support"></a>
 </p>
 
+<h1 align="center">Open source for real infrastructure</h1>
+
 <p align="center">
-  <b>Open Source</b> | <b>Homelab</b> | <b>Self-Hosted</b> | <b>Security</b> | <b>Automation</b>
+  I build practical software for <strong>homelabs</strong>, <strong>self-hosted environments</strong> and people who actually run systems.<br>
+  The goal is simple: useful tools, clean UX, strong defaults and full ownership of the stack.
 </p>
 
-## Hey, I'm Marcel
+<p align="center">
+  <a href="https://github.com/bifrost0x?tab=followers"><img src="https://img.shields.io/github/followers/bifrost0x?label=Followers&style=flat-square" alt="Followers"></a>
+  <a href="https://github.com/bifrost0x/webssh/forks"><img src="https://img.shields.io/github/forks/bifrost0x/webssh?label=WebSSH%20Forks&style=flat-square" alt="WebSSH forks"></a>
+  <a href="https://github.com/Azure/Azure-Sentinel/pulls?q=is%3Apr+author%3Abifrost0x"><img src="https://img.shields.io/badge/Upstream-Contributor-1F6FEB?style=flat-square&logo=github" alt="Upstream contributor"></a>
+</p>
 
-I build and maintain **open-source software for self-hosted environments, homelabs and practical infrastructure work**.
+---
 
-I like tools that are understandable, deployable and useful without depending on someone else's control plane. Security matters, but mostly as part of building software properly: sane defaults, clear trust boundaries, good recovery paths and no unnecessary surprises.
+## What I build
 
-On GitHub you'll mostly find:
+<table>
+<tr>
+<td width="33.33%" valign="top">
 
-- **open-source tools** I actually use myself
-- **self-hosted software** for homelabs and small teams
-- experiments around **automation, infrastructure and admin workflows**
-- security hardening where it improves the product instead of becoming the product
+### Open source
 
-> **Build useful things. Own the stack. Share what works.**
+Software that is understandable, maintainable and useful outside of a demo.
+
+- practical features
+- transparent behavior
+- documentation that helps
+- no unnecessary lock-in
+
+</td>
+<td width="33.33%" valign="top">
+
+### Homelab
+
+Tools and workflows for infrastructure you actually own and operate.
+
+- self-hosted services
+- Docker and Linux
+- backup and recovery
+- automation and observability
+
+</td>
+<td width="33.33%" valign="top">
+
+### Security-minded
+
+Security is part of the engineering, not the entire identity of the project.
+
+- strong defaults
+- clear trust boundaries
+- authentication and auditability
+- safe operational workflows
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -40,18 +79,16 @@ On GitHub you'll mostly find:
 
 **A self-hosted SSH and SFTP workspace for homelabs and teams.**
 
-WebSSH brings browser-based terminal access, SFTP workflows and practical admin tooling together in one self-hosted application.
+WebSSH brings terminal access, file management and everyday administration into one browser-based workspace while keeping control of the infrastructure on your side.
 
-The goal is simple: keep control of your infrastructure while making day-to-day administration more comfortable.
-
-**Highlights**
-- multi-session SSH workspace
-- SFTP and file-management workflows
+**Core capabilities**
+- multi-session SSH and split panes
+- SFTP file management
 - passkeys and OIDC
 - encrypted SSH key storage
-- Tailscale SSH support
+- Tailscale SSH
 - audit logging and export
-- backup and restore workflows
+- backup and restore
 - Docker-first deployment
 
 <p>
@@ -64,21 +101,20 @@ The goal is simple: keep control of your infrastructure while making day-to-day 
 </td>
 <td width="36%" valign="top">
 
-**Stack**
+**Built with**
 
 `Python` `Flask` `Socket.IO`  
 `Paramiko` `SFTP` `WebAuthn`  
-`OIDC` `Docker` `Redis`  
-`CodeQL` `Dependabot` `Trivy`
+`OIDC` `Docker` `Redis`
 
 **Built around**
 
-- self-hosting
-- admin usability
-- sane defaults
+- self-hosted ownership
+- strong admin UX
 - recoverability
-- clear trust boundaries
+- security-minded defaults
 - reproducible delivery
+- no telemetry
 
 </td>
 </tr>
@@ -93,32 +129,32 @@ The goal is simple: keep control of your infrastructure while making day-to-day 
 
 ---
 
-## What I like building
+## Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Homelab and self-hosted
+### Current focus
 
-- browser-based admin tools
-- containerized services
-- backup and recovery workflows
-- monitoring and observability
-- network and infrastructure tooling
-- practical automation
+Right now I am mostly working on:
+
+- growing and polishing **WebSSH**
+- better **self-hosted admin tooling**
+- practical **homelab workflows**
+- automation around Docker and Linux
+- making complex operations feel simpler
 
 </td>
 <td width="50%" valign="top">
 
-### Open software
+### Upstream contributions
 
-- tools with transparent behavior
-- software that works without cloud lock-in
-- projects that are easy to run yourself
-- useful defaults instead of endless setup
-- documentation that helps people get started
-- maintainable projects that can grow over time
+My professional security background still shows up in selected upstream work.
+
+- [`Azure/Azure-Sentinel` contributions](https://github.com/Azure/Azure-Sentinel/pulls?q=is%3Apr+author%3Abifrost0x)
+- [`PR #14702`](https://github.com/Azure/Azure-Sentinel/pull/14702) - AI agent configuration drift hunting queries
+- [`PR #14678`](https://github.com/Azure/Azure-Sentinel/pull/14678) - Training Lab identity onboarding automation
 
 </td>
 </tr>
@@ -126,46 +162,24 @@ The goal is simple: keep control of your infrastructure while making day-to-day 
 
 ---
 
-## Current focus
-
-- growing and improving **WebSSH**
-- building **open-source software** around real infrastructure needs
-- **homelab** tooling and self-hosted workflows
-- admin UX that makes complex tasks easier
-- automation, Docker and Linux
-- hardening and recovery where they add real value
-
----
-
 ## Toolbox
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/CodeQL-181717?style=flat-square&logo=github&logoColor=white" alt="CodeQL">
   <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale">
   <img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox">
   <img src="https://img.shields.io/badge/Self--Hosted-2ea043?style=flat-square&logo=serverfault&logoColor=white" alt="Self-hosted">
-  <img src="https://img.shields.io/badge/Open_Source-181717?style=flat-square&logo=github&logoColor=white" alt="Open Source">
 </p>
-
----
-
-## Security background
-
-Security is my professional background, so it naturally influences how I build software: authentication, least privilege, auditability, dependency hygiene and recovery are things I care about even when the project itself is not a security product.
-
-I also contribute upstream to the official [`Azure/Azure-Sentinel`](https://github.com/Azure/Azure-Sentinel) repository:
-
-- [`PR #14702`](https://github.com/Azure/Azure-Sentinel/pull/14702) - AI agent configuration drift hunting queries
-- [`PR #14678`](https://github.com/Azure/Azure-Sentinel/pull/14678) - Training Lab identity onboarding automation
-
----
-
-## Around GitHub
 
 <p align="center">
   <a href="https://github.com/bifrost0x?tab=repositories"><img src="https://img.shields.io/badge/Explore-my%20repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"></a>
   <a href="https://github.com/bifrost0x/webssh/discussions"><img src="https://img.shields.io/badge/Join-WebSSH%20Discussions-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="WebSSH discussions"></a>
+</p>
+
+<p align="center">
+  <sub>Build useful things. Own the stack. Share what works.</sub>
 </p>
