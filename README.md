@@ -6,6 +6,8 @@
   <a href="https://graewer.com"><img src="https://img.shields.io/badge/Website-graewer.com-111827?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Website"></a>
   <a href="https://www.linkedin.com/in/mgraewer/"><img src="https://img.shields.io/badge/LinkedIn-mgraewer-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/bifrost0x/webssh"><img src="https://img.shields.io/badge/Featured-WebSSH-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Featured project WebSSH"></a>
+  <a href="https://github.com/sponsors/bifrost0x"><img src="https://img.shields.io/badge/GitHub-Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor bifrost0x on GitHub"></a>
+  <a href="https://patreon.com/cw/bifrost0x"><img src="https://img.shields.io/badge/Patreon-Support-FF424D?style=for-the-badge&logo=patreon&logoColor=white" alt="Support bifrost0x on Patreon"></a>
   <a href="https://buymeacoffee.com/bifrost0x"><img src="https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Support"></a>
 </p>
 
