@@ -8,7 +8,7 @@
   <a href="https://github.com/bifrost0x/webssh"><img src="https://img.shields.io/badge/Featured-WebSSH-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Featured project WebSSH"></a>
   <a href="https://github.com/sponsors/bifrost0x"><img src="https://img.shields.io/badge/GitHub-Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor bifrost0x on GitHub"></a>
   <a href="https://patreon.com/cw/bifrost0x"><img src="https://img.shields.io/badge/Patreon-Support-FF424D?style=for-the-badge&logo=patreon&logoColor=white" alt="Support bifrost0x on Patreon"></a>
-  <a href="https://buymeacoffee.com/bifrost0x"><img src="https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Support"></a>
+  <a href="https://buymeacoffee.com/bifrost0x"><img src="https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Support bifrost0x on Buy Me a Coffee"></a>
 </p>
 
 <h1 align="center">Open source for real infrastructure</h1>
@@ -28,19 +28,21 @@
 
 ### [WebSSH](https://github.com/bifrost0x/webssh)
 
-**A self-hosted SSH and SFTP workspace for homelabs and teams.**
+**A secure, self-hosted SSH, SFTP and server operations workspace for homelabs and teams.**
 
-WebSSH brings terminal access, file management and everyday administration into one browser-based workspace while keeping control of the infrastructure on your side.
+WebSSH combines multi-session terminals, remote file workflows, live Linux diagnostics and everyday administration in one browser-based workspace. It is multi-user by design and keeps connection data and infrastructure control on your side.
 
 **Core capabilities**
-- multi-session SSH and split panes
-- SFTP file management
-- passkeys and OIDC
-- encrypted SSH key storage
-- Tailscale SSH
-- audit logging and export
-- backup and restore
-- Docker-first deployment
+- multi-session SSH, split panes and persistent tmux sessions
+- live Linux monitoring and expanded diagnostics
+- source-first SFTP workspace and server-to-server transfers
+- LDAP / Active Directory, passkeys and OIDC
+- encrypted SSH keys and host trust management
+- Tailscale SSH, jump hosts and saved connections
+- reusable command sets and command palette
+- admin controls, audit logging and resource quotas
+- verified backup, restore and secret rotation
+- Docker-first, self-hosted deployment
 
 <p>
   <a href="https://bifrost0x.github.io/webssh/">Product site</a> |
@@ -56,7 +58,7 @@ WebSSH brings terminal access, file management and everyday administration into 
 
 `Python` `Flask` `Socket.IO`  
 `Paramiko` `SFTP` `WebAuthn`  
-`OIDC` `Docker` `Redis`
+`OIDC` `LDAP / AD` `Docker` `Redis`
 
 **Built around**
 
@@ -76,6 +78,7 @@ WebSSH brings terminal access, file management and everyday administration into 
   <a href="https://github.com/bifrost0x/webssh"><img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
   <a href="https://github.com/bifrost0x/webssh/pkgs/container/webssh"><img src="https://img.shields.io/badge/Container-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker container"></a>
   <a href="https://github.com/bifrost0x/webssh"><img src="https://img.shields.io/badge/Deployment-Self--Hosted-1F6FEB?style=flat-square" alt="Self-hosted deployment"></a>
+  <a href="https://github.com/bifrost0x/webssh/blob/main/docs/ldap-authentication.md"><img src="https://img.shields.io/badge/Auth-LDAP%20%2F%20AD-7C3AED?style=flat-square" alt="Optional LDAP and Active Directory authentication"></a>
 </p>
 
 ---
@@ -127,7 +130,7 @@ My security background shapes how I build without turning every project into a s
 
 ## Selected upstream work
 
-My professional security background also shows up in selected contributions to the official [`Azure/Azure-Sentinel`](https://github.com/Azure/Azure-Sentinel) repository.
+My professional security background also shows up in selected merged contributions to the official [`Azure/Azure-Sentinel`](https://github.com/Azure/Azure-Sentinel) repository.
 
 <table>
 <tr>
