@@ -28,18 +28,20 @@
 
 ### [WebSSH](https://github.com/bifrost0x/webssh)
 
-**A secure, self-hosted SSH, SFTP and server operations workspace for homelabs and teams.**
+**A secure, self-hosted SSH and SFTP workspace for homelabs and teams.**
 
-WebSSH combines multi-session terminals, remote file workflows, live Linux diagnostics and everyday administration in one browser-based workspace. It is multi-user by design and keeps connection data and infrastructure control on your side.
+WebSSH keeps terminal work, files, commands, diagnostics and notes in one responsive browser workspace. It is self-hosted, multi-user and built without a hosted control plane or runtime CDN dependencies.
 
 **Core capabilities**
-- multi-session SSH, split panes and persistent tmux sessions
-- live Linux monitoring and expanded diagnostics
-- source-first SFTP workspace and server-to-server transfers
-- LDAP / Active Directory, passkeys and OIDC
-- encrypted SSH keys and host trust management
+- multi-session SSH, 1-, 2- and 4-pane layouts, and persistent tmux sessions
+- session-aware Files, Commands, Diagnostics and Notes
+- active-session monitoring and expanded Linux diagnostics
+- source-first SFTP workspace with dual panes and server-to-server transfers
+- optional LDAP / Active Directory and OIDC sign-in, including LDAP auto-provisioning
+- optional passkeys, TOTP and one-time Recovery Codes
+- action-bound confirmation for protected account and administrative changes
+- encrypted SSH keys and per-user host trust management
 - Tailscale SSH, jump hosts and saved connections
-- reusable command sets and command palette
 - admin controls, audit logging and resource quotas
 - verified backup, restore and secret rotation
 - Docker-first, self-hosted deployment
@@ -47,6 +49,8 @@ WebSSH combines multi-session terminals, remote file workflows, live Linux diagn
 <p>
   <a href="https://bifrost0x.github.io/webssh/">Product site</a> |
   <a href="https://github.com/bifrost0x/webssh">Repository</a> |
+  <a href="https://github.com/bifrost0x/webssh/wiki">Documentation</a> |
+  <a href="https://github.com/bifrost0x/webssh/releases">Releases</a> |
   <a href="https://github.com/bifrost0x/webssh/discussions">Discussions</a> |
   <a href="https://github.com/bifrost0x/webssh/pkgs/container/webssh">Container</a>
 </p>
@@ -58,7 +62,7 @@ WebSSH combines multi-session terminals, remote file workflows, live Linux diagn
 
 `Python` `Flask` `Socket.IO`  
 `Paramiko` `SFTP` `WebAuthn`  
-`OIDC` `LDAP / AD` `Docker` `Redis`
+`OIDC` `LDAP / AD` `TOTP` `Docker` `Redis`
 
 **Built around**
 
@@ -78,7 +82,7 @@ WebSSH combines multi-session terminals, remote file workflows, live Linux diagn
   <a href="https://github.com/bifrost0x/webssh"><img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
   <a href="https://github.com/bifrost0x/webssh/pkgs/container/webssh"><img src="https://img.shields.io/badge/Container-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker container"></a>
   <a href="https://github.com/bifrost0x/webssh"><img src="https://img.shields.io/badge/Deployment-Self--Hosted-1F6FEB?style=flat-square" alt="Self-hosted deployment"></a>
-  <a href="https://github.com/bifrost0x/webssh/blob/main/docs/ldap-authentication.md"><img src="https://img.shields.io/badge/Auth-LDAP%20%2F%20AD-7C3AED?style=flat-square" alt="Optional LDAP and Active Directory authentication"></a>
+  <a href="https://github.com/bifrost0x/webssh/wiki/Authentication-Overview"><img src="https://img.shields.io/badge/Auth-LDAP%20%2F%20AD%20%2B%20MFA-7C3AED?style=flat-square" alt="Optional LDAP, Active Directory and multi-factor authentication"></a>
 </p>
 
 ---
