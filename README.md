@@ -157,6 +157,14 @@ An idempotent Azure Cloud Shell workflow for managed identity creation and Micro
 
 ---
 
+## GitHub developer snapshot
+
+<p align="center">
+  <img src="./assets/developer-archetype-rising-star.png" width="100%" alt="Developer archetype result: Rising Star, top 10 percent among GitHub developers worldwide">
+</p>
+
+---
+
 ## Toolbox
 
 <p align="center">
