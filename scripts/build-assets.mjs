@@ -60,7 +60,7 @@ const HERO_THEME = {
   light: {
     bg: '#fbfcfe', border: '#d8dee6', ink: '#0b1220', soft: '#334155', muted: '#64748b',
     aurora: ['#38bdf8', '#8b5cf6', '#ec4899'], auroraOpacity: [0.3, 0.26, 0.18],
-    arc: ['#0891b2', '#7c3aed', '#c026d3'], spark: '#ffffff',
+    arc: ['#0891b2', '#7c3aed', '#c026d3'], spark: '#1d4ed8',
     accent: '#0e7490', pill: '#ffffff', pillBorder: '#d5dce5',
     grid: '#0b1220', gridOpacity: 0.05, stars: false,
   },
@@ -302,14 +302,14 @@ function webssh() {
   const total = 14;
 
   const win = { x: 610, y: 44, w: 530, h: 312, rail: 138 };
-  const size = 14;
+  const size = 15;
   const cw = size * 0.6;
   const lx = win.x + win.rail + 20;
-  const ly = (i) => win.y + 36 + 36 + i * 27;
+  const ly = (i) => win.y + 36 + 40 + i * 32;
 
   const script = [
     { type: 'cmd', text: 'ssh atlas', t0: 0.5, t1: 1.3 },
-    { type: 'out', text: 'host key verified  mlkem768x25519-sha256', at: 1.8, fill: '#6b7785' },
+    { type: 'out', text: 'kex mlkem768x25519-sha256  host key ok', at: 1.8, fill: '#6b7785' },
     { type: 'cmd', text: 'uptime', t0: 3.0, t1: 3.6 },
     { type: 'out', text: ' 18:42 up 41 days, load average: 0.08', at: 4.0, fill: '#c3ccd6' },
     { type: 'cmd', text: 'systemctl is-active caddy', t0: 5.4, t1: 7.2 },
@@ -395,18 +395,18 @@ function webssh() {
 ${css.join('\n')}`,
     defs: `${clips}<filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="22"/></filter>`,
     body: `
-<g class="in">${label({ x: 64, y: 70, text: 'SSH WORKSPACE', accent: lime })}</g>
-<g class="in i1"><g transform="translate(60 100) scale(.42)">
+<g class="in">${label({ x: 64, y: 92, text: 'SSH WORKSPACE', accent: lime })}</g>
+<g class="in i1"><g transform="translate(60 124) scale(.42)">
 <rect x="6" y="6" width="116" height="116" rx="14" fill="#06090a" stroke="${lime}" stroke-width="7"/>
 <path d="m34 35 28 28-28 28" fill="none" stroke="${lime}" stroke-width="9" stroke-linecap="square"/>
 <path d="M70 92h29" stroke="${lime}" stroke-width="9"/>
 </g></g>
-<text class="in i1" x="130" y="146" font-family="${SANS}" font-size="56" font-weight="800" letter-spacing="-1.8" fill="${CARD.ink}">WebSSH</text>
+<text class="in i1" x="130" y="170" font-family="${SANS}" font-size="56" font-weight="800" letter-spacing="-1.8" fill="${CARD.ink}">WebSSH</text>
 <g class="in i2" font-family="${SANS}" font-size="25" fill="${CARD.soft}">
-<text x="64" y="212">Your self-hosted SSH, files and</text>
-<text x="64" y="246">automation workspace.</text>
+<text x="64" y="232">Your self-hosted SSH, files and</text>
+<text x="64" y="266">automation workspace.</text>
 </g>
-<g class="in i3">${monoText({ x: 64, y: 330, size: 14, spacing: 1.6, parts: [{ text: 'GO  /  APACHE-2.0  /  ', fill: '#8591a0' }, { text: 'GETWEBSSH.COM', fill: lime }] }).svg}</g>
+<g class="in i3">${monoText({ x: 64, y: 318, size: 14, spacing: 1.6, parts: [{ text: 'GO  /  APACHE-2.0  /  ', fill: '#8591a0' }, { text: 'GETWEBSSH.COM', fill: lime }] }).svg}</g>
 <g class="in i1">
 <rect x="${win.x + 20}" y="${win.y + 40}" width="${win.w - 40}" height="${win.h - 30}" rx="20" fill="${lime}" opacity=".13" filter="url(#shadow)"/>
 <rect x="${win.x}" y="${win.y}" width="${win.w}" height="${win.h}" rx="14" fill="${termBg}" stroke="#232c38"/>
@@ -492,10 +492,24 @@ function homegrid() {
       const cx = ox + col * (size + gap);
       const cy = oy + r * (size + gap);
       const hot = i === 5;
+      const ink = hot ? '#0b1210' : '#3b4959';
+      const gx = cx + size / 2;
+      const gy = cy + 23;
+      const glyph = [
+        `<circle cx="${gx}" cy="${gy}" r="8" fill="${ink}"/>`,
+        `<rect x="${gx - 8}" y="${gy - 8}" width="16" height="16" rx="4" fill="${ink}"/>`,
+        `<path d="M${gx} ${gy - 9}l9 9-9 9-9-9z" fill="${ink}"/>`,
+        `<circle cx="${gx}" cy="${gy}" r="6.5" fill="none" stroke="${ink}" stroke-width="3.5"/>`,
+        `<path d="M${gx - 9} ${gy + 7}l9-16 9 16z" fill="${ink}"/>`,
+        `<path d="M${gx - 8} ${gy}h16M${gx} ${gy - 8}v16" stroke="${ink}" stroke-width="4" stroke-linecap="round"/>`,
+        `<rect x="${gx - 9}" y="${gy - 6}" width="18" height="12" rx="6" fill="${ink}"/>`,
+        `<path d="M${gx - 8} ${gy - 6}h16M${gx - 8} ${gy}h16M${gx - 8} ${gy + 6}h10" stroke="${ink}" stroke-width="3" stroke-linecap="round"/>`,
+      ][i];
+      const bar = 18 + (i % 3) * 5;
       cells +=
         `<g class="cell g${i}"><rect${hot ? ' class="hot"' : ''} x="${cx}" y="${cy}" width="${size}" height="${size}" rx="15" fill="${hot ? green : '#121821'}" stroke="${hot ? 'none' : '#242e3a'}"/>` +
-        `<circle cx="${cx + 20}" cy="${cy + 22}" r="7" fill="${hot ? '#0b1210' : '#33404f'}"/>` +
-        `<rect x="${cx + 13}" y="${cy + 38}" width="${hot ? 32 : 20 + (i % 3) * 6}" height="5" rx="2.5" fill="${hot ? '#0b1210' : '#283340'}"/></g>`;
+        glyph +
+        `<rect x="${n2(gx - bar / 2)}" y="${cy + 42}" width="${bar}" height="4" rx="2" fill="${hot ? '#0b1210' : '#283340'}" opacity="${hot ? 0.7 : 1}"/></g>`;
       css += `.g${i}{animation-delay:${n2((r + col) * 0.1 + 0.1)}s}`;
     }
   }
@@ -579,6 +593,23 @@ ${REDUCED}
 `;
 }
 
+/* ------------------------------------------------------------- divider */
+
+function divider() {
+  const stops = ['#22d3ee', '#7c5cff', '#e25ad8'];
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 20" width="1200" height="20" role="presentation">
+<style>
+.run{stroke-dasharray:5 95;animation:run 7s linear infinite}
+@keyframes run{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+${REDUCED}
+</style>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="${stops[0]}" stop-opacity="0"/><stop offset=".25" stop-color="${stops[0]}"/><stop offset=".5" stop-color="${stops[1]}"/><stop offset=".75" stop-color="${stops[2]}"/><stop offset="1" stop-color="${stops[2]}" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 10H1200" stroke="url(#g)" stroke-width="1.2" opacity=".5"/>
+<path class="run" d="M0 10H1200" pathLength="100" stroke="url(#g)" stroke-width="2.6" stroke-linecap="round"/>
+</svg>
+`;
+}
+
 /* --------------------------------------------------------------- write */
 
 const files = {
@@ -592,6 +623,7 @@ const files = {
   'dhcpulse.svg': dhcpulse(),
   'toolbox-dark.svg': toolbox('dark'),
   'toolbox-light.svg': toolbox('light'),
+  'divider.svg': divider(),
 };
 
 mkdirSync(OUT, { recursive: true });

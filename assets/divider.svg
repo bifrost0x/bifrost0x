@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 20" width="1200" height="20" role="presentation">
+<style>
+.run{stroke-dasharray:5 95;animation:run 7s linear infinite}
+@keyframes run{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".25" stop-color="#22d3ee"/><stop offset=".5" stop-color="#7c5cff"/><stop offset=".75" stop-color="#e25ad8"/><stop offset="1" stop-color="#e25ad8" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 10H1200" stroke="url(#g)" stroke-width="1.2" opacity=".5"/>
+<path class="run" d="M0 10H1200" pathLength="100" stroke="url(#g)" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

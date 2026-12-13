@@ -59,7 +59,7 @@
 - **[HomeGrid](https://github.com/bifrost0x/homegrid)** is a start page for your homelab with offline icons, themes and flexible layouts, in one small container. [Website](https://bifrost0x.github.io/homegrid/)
 - **[DHCPulse](https://github.com/bifrost0x/dhcpulse)** turns DHCP configuration exports into a searchable inventory, a review queue and a validated change plan, entirely in the browser. [Open the app](https://bifrost0x.github.io/dhcpulse/)
 
-<br>
+<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
 ### How I build
 
