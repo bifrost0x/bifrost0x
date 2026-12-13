@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" width="400" height="420" role="img" aria-labelledby="t d">
+<title id="t">HomeGrid</title>
+<desc id="d">HomeGrid, a self-hosted start page for your homelab. A grid of service tiles, one cycling through accent colours.</desc>
+<style>
+.halo{animation:halo 7s ease-in-out infinite}
+@keyframes halo{0%,100%{opacity:1}50%{opacity:.55}}
+.in{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}.i1{animation-delay:.1s}.i2{animation-delay:.2s}.i3{animation-delay:.32s}@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+.cell{transform-box:fill-box;transform-origin:50% 50%;animation:pop 10s cubic-bezier(.2,.8,.2,1) infinite}
+.hot{animation:accent 10s ease-in-out infinite}
+.g0{animation-delay:0.1s}.g1{animation-delay:0.2s}.g2{animation-delay:0.3s}.g3{animation-delay:0.4s}.g4{animation-delay:0.2s}.g5{animation-delay:0.3s}.g6{animation-delay:0.4s}.g7{animation-delay:0.5s}
+@keyframes pop{0%{opacity:0;transform:scale(.6)}6%,100%{opacity:1;transform:scale(1)}}
+@keyframes accent{0%,20%{fill:#7fcf93}30%,45%{fill:#f2c572}55%,70%{fill:#7cc4f5}80%,92%{fill:#d0a3f0}100%{fill:#7fcf93}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="panel"><rect x="1" y="1" width="398" height="418" rx="22"/></clipPath>
+<radialGradient id="halo" gradientUnits="userSpaceOnUse" cx="312" cy="0" r="357"><stop offset="0" stop-color="#7fcf93" stop-opacity=".3"/><stop offset=".5" stop-color="#7fcf93" stop-opacity=".07"/><stop offset="1" stop-color="#7fcf93" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7fcf93" stop-opacity="0"/><stop offset=".5" stop-color="#7fcf93" stop-opacity=".9"/><stop offset="1" stop-color="#7fcf93" stop-opacity="0"/></linearGradient>
+
+</defs>
+<rect x=".5" y=".5" width="399" height="419" rx="22.5" fill="#090c11" stroke="#1b222c"/>
+<g clip-path="url(#panel)">
+<rect width="400" height="420" fill="url(#grid)"/>
+<rect class="halo" width="400" height="420" fill="url(#halo)"/>
+<rect x="80" y="0" width="240" height="1.5" fill="url(#edge)"/>
+
+<g class="in"><circle cx="38" cy="48" r="4" fill="#7fcf93"/><text x="50" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" textLength="101" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#aab4c0">START PAGE</tspan></text></g>
+<g class="cell g0"><rect x="66" y="92" width="58" height="58" rx="15" fill="#121821" stroke="#242e3a"/><circle cx="86" cy="114" r="7" fill="#33404f"/><rect x="79" y="130" width="20" height="5" rx="2.5" fill="#283340"/></g><g class="cell g1"><rect x="136" y="92" width="58" height="58" rx="15" fill="#121821" stroke="#242e3a"/><circle cx="156" cy="114" r="7" fill="#33404f"/><rect x="149" y="130" width="26" height="5" rx="2.5" fill="#283340"/></g><g class="cell g2"><rect x="206" y="92" width="58" height="58" rx="15" fill="#121821" stroke="#242e3a"/><circle cx="226" cy="114" r="7" fill="#33404f"/><rect x="219" y="130" width="32" height="5" rx="2.5" fill="#283340"/></g><g class="cell g3"><rect x="276" y="92" width="58" height="58" rx="15" fill="#121821" stroke="#242e3a"/><circle cx="296" cy="114" r="7" fill="#33404f"/><rect x="289" y="130" width="20" height="5" rx="2.5" fill="#283340"/></g><g class="cell g4"><rect x="66" y="162" width="58" height="58" rx="15" fill="#121821" stroke="#242e3a"/><circle cx="86" cy="184" r="7" fill="#33404f"/><rect x="79" y="200" width="26" height="5" rx="2.5" fill="#283340"/></g><g class="cell g5"><rect class="hot" x="136" y="162" width="58" height="58" rx="15" fill="#7fcf93" stroke="none"/><circle cx="156" cy="184" r="7" fill="#0b1210"/><rect x="149" y="200" width="32" height="5" rx="2.5" fill="#0b1210"/></g><g class="cell g6"><rect x="206" y="162" width="58" height="58" rx="15" fill="#121821" stroke="#242e3a"/><circle cx="226" cy="184" r="7" fill="#33404f"/><rect x="219" y="200" width="20" height="5" rx="2.5" fill="#283340"/></g><g class="cell g7"><rect x="276" y="162" width="58" height="58" rx="15" fill="#121821" stroke="#242e3a"/><circle cx="296" cy="184" r="7" fill="#33404f"/><rect x="289" y="200" width="26" height="5" rx="2.5" fill="#283340"/></g>
+<text class="in i1" x="32" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1.2" fill="#f2f5f8">HomeGrid</text><g class="in i2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19.5" fill="#aab4c0"><text x="34" y="334">Your services, one click away.</text></g><g class="in i3"><text x="34" y="368" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" textLength="256.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8591a0">GO  /  REACT  /  APACHE-2.0</tspan></text></g>
+</g>
+</svg>

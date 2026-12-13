@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" width="400" height="420" role="img" aria-labelledby="t d">
+<title id="t">Varde</title>
+<desc id="d">Varde, security advisories for the self-hosted apps you run. A signal fire burns on a cairn.</desc>
+<style>
+.halo{animation:halo 7s ease-in-out infinite}
+@keyframes halo{0%,100%{opacity:1}50%{opacity:.55}}
+.in{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}.i1{animation-delay:.1s}.i2{animation-delay:.2s}.i3{animation-delay:.32s}@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+.flame{transform-box:fill-box;transform-origin:50% 100%;animation:flicker 1.9s ease-in-out infinite}
+.core{transform-box:fill-box;transform-origin:50% 100%;animation:flicker 1.3s ease-in-out -.4s infinite}
+.heat{animation:heat 3.8s ease-in-out infinite}
+.ember{opacity:0;animation:ember 4s ease-out infinite}
+.e0{animation-delay:-0s;animation-duration:3.6s}.e1{animation-delay:-0.85s;animation-duration:4.3s}.e2{animation-delay:-1.7s;animation-duration:5s}.e3{animation-delay:-2.55s;animation-duration:3.6s}.e4{animation-delay:-3.4s;animation-duration:4.3s}
+@keyframes flicker{0%,100%{transform:scale(1,1) skewX(0)}30%{transform:scale(.95,1.09) skewX(-3deg)}60%{transform:scale(1.04,.95) skewX(2.5deg)}80%{transform:scale(.98,1.05) skewX(-1deg)}}
+@keyframes heat{0%,100%{opacity:.75}50%{opacity:.4}}
+@keyframes ember{0%{opacity:0;transform:translate(0,0)}15%{opacity:.9}100%{opacity:0;transform:translate(12px,-70px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="panel"><rect x="1" y="1" width="398" height="418" rx="22"/></clipPath>
+<radialGradient id="halo" gradientUnits="userSpaceOnUse" cx="312" cy="0" r="357"><stop offset="0" stop-color="#F2602F" stop-opacity=".3"/><stop offset=".5" stop-color="#F2602F" stop-opacity=".07"/><stop offset="1" stop-color="#F2602F" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F2602F" stop-opacity="0"/><stop offset=".5" stop-color="#F2602F" stop-opacity=".9"/><stop offset="1" stop-color="#F2602F" stop-opacity="0"/></linearGradient>
+<radialGradient id="heat" gradientUnits="userSpaceOnUse" cx="203" cy="132" r="150"><stop offset="0" stop-color="#F2602F" stop-opacity=".7"/><stop offset=".45" stop-color="#F2602F" stop-opacity=".16"/><stop offset="1" stop-color="#F2602F" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x=".5" y=".5" width="399" height="419" rx="22.5" fill="#090c11" stroke="#1b222c"/>
+<g clip-path="url(#panel)">
+<rect width="400" height="420" fill="url(#grid)"/>
+<rect class="halo" width="400" height="420" fill="url(#halo)"/>
+<rect x="80" y="0" width="240" height="1.5" fill="url(#edge)"/>
+
+<rect class="heat" width="400" height="300" fill="url(#heat)" opacity=".75"/>
+<g class="in"><circle cx="38" cy="48" r="4" fill="#F2602F"/><text x="50" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" textLength="101" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#aab4c0">ADVISORIES</tspan></text></g>
+<circle class="ember e0" cx="188" cy="118" r="1.5" fill="#FFB27A"/><circle class="ember e1" cx="196" cy="118" r="2" fill="#FFB27A"/><circle class="ember e2" cx="204" cy="118" r="1.5" fill="#FFB27A"/><circle class="ember e3" cx="212" cy="118" r="2" fill="#FFB27A"/><circle class="ember e4" cx="220" cy="118" r="1.5" fill="#FFB27A"/>
+<g transform="translate(112 66) scale(2.75)">
+<path fill="none" stroke="#A3B0BC" stroke-width="2.6" stroke-linecap="round" d="M43.05 4.65A29.5 29.5 0 1 1 20.95 4.65"/>
+<path fill="#A3B0BC" d="M11.4 47Q32 37 52.6 47A25.5 25.5 0 0 1 11.4 47z"/>
+<g fill="#A3B0BC"><path d="M19.5 42.6l3.1-5 17.2-1 4.8 4.8z"/><path d="M23.4 35l2.8-4.4 12.2-.4 1.6 4.2z"/><path d="M28.6 28.4l1.6-3.2 6.4.2.4 2.8z"/></g>
+<g transform="translate(33.2 23.7) scale(1.25) translate(-32 -23.7)">
+<path class="flame" fill="#F2602F" d="M32 7c1 3.9 5.6 6.5 5.6 11.2 0 3.2-2.5 5.5-5.6 5.5s-5.6-2.3-5.6-5.5c0-2.3 1.3-3.9 2.5-5.3.2 1.5.9 2.6 2 3.1.3-3.4.3-6.3 1.1-9z"/>
+<path class="core" fill="#FFB27A" d="M32 15.5c.4 1.6 2.3 2.6 2.3 4.5 0 1.3-1 2.2-2.3 2.2s-2.3-.9-2.3-2.2c0-.9.5-1.6 1-2.1.1.6.4 1 .8 1.2.1-1.3.1-2.5.5-3.6z"/>
+</g>
+</g>
+<text class="in i1" x="32" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1.2" fill="#f2f5f8">Varde</text><g class="in i2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19.5" fill="#aab4c0"><text x="34" y="334">Lit only when it matters.</text></g><g class="in i3"><text x="34" y="368" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" textLength="161.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8591a0">GO  /  APACHE-2.0</tspan></text></g>
+</g>
+</svg>

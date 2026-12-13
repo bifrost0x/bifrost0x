@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="t d">
+<title id="t">bifrost0x</title>
+<desc id="d">Self-hosted tools for people who run their own infrastructure. Northern lights drift behind thin arcs of light.</desc>
+<style>
+.blob{transform-box:fill-box;transform-origin:50% 50%}
+.arc{fill:none;stroke-linecap:round;stroke-dasharray:100 100;animation:draw 2.6s cubic-bezier(.3,.7,.2,1) both}
+.d1{animation-delay:.25s}.d2{animation-delay:.5s}
+.spark{fill:none;stroke-linecap:round;stroke-dasharray:2.2 97.8;animation:run 11s linear -3s infinite}
+.late{stroke-dasharray:1.4 98.6;animation-duration:17s;animation-delay:-9s}
+.tw{fill:#fff;animation:twinkle 5s ease-in-out infinite}
+.t1{animation-delay:-1.3s;animation-duration:6.5s}.t2{animation-delay:-2.9s;animation-duration:4.2s}.t3{animation-delay:-4.1s;animation-duration:7.4s}
+.cursor{animation:blink 1.05s steps(1,end) infinite}
+.in{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}.i1{animation-delay:.1s}.i2{animation-delay:.2s}.i3{animation-delay:.32s}@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes run{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes twinkle{0%,100%{opacity:.9}50%{opacity:.15}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.a0{animation:drift0 18s ease-in-out -0s infinite alternate}
+@keyframes drift0{from{transform:translate(0,0) scale(1)}to{transform:translate(46px,26px) scale(1.12)}}
+.a1{animation:drift1 23s ease-in-out -4s infinite alternate}
+@keyframes drift1{from{transform:translate(0,0) scale(1)}to{transform:translate(-38px,-30px) scale(0.9)}}
+.a2{animation:drift2 28s ease-in-out -8s infinite alternate}
+@keyframes drift2{from{transform:translate(0,0) scale(1)}to{transform:translate(30px,-18px) scale(1.15)}}
+@keyframes c0{0%{transform:translateX(0);animation-timing-function:steps(37,end)}8.93%{transform:translateX(399.6px)}21.73%{transform:translateX(399.6px);animation-timing-function:steps(37,end)}24.11%,100%{transform:translateX(0)}}
+.p0{opacity:1;animation:show 16.8s linear 0s infinite}
+.c0{transform:translateX(399.6px);animation:c0 16.8s linear 0s infinite}
+@keyframes c1{0%{transform:translateX(0);animation-timing-function:steps(32,end)}8%{transform:translateX(345.6px)}21.73%{transform:translateX(345.6px);animation-timing-function:steps(32,end)}24.11%,100%{transform:translateX(0)}}
+.p1{opacity:0;animation:show 16.8s linear -12.6s infinite}
+.c1{transform:translateX(0px);animation:c1 16.8s linear -12.6s infinite}
+@keyframes c2{0%{transform:translateX(0);animation-timing-function:steps(33,end)}8.25%{transform:translateX(356.4px)}21.73%{transform:translateX(356.4px);animation-timing-function:steps(33,end)}24.11%,100%{transform:translateX(0)}}
+.p2{opacity:0;animation:show 16.8s linear -8.4s infinite}
+.c2{transform:translateX(0px);animation:c2 16.8s linear -8.4s infinite}
+@keyframes c3{0%{transform:translateX(0);animation-timing-function:steps(31,end)}7.75%{transform:translateX(334.8px)}21.73%{transform:translateX(334.8px);animation-timing-function:steps(31,end)}24.11%,100%{transform:translateX(0)}}
+.p3{opacity:0;animation:show 16.8s linear -4.2s infinite}
+.c3{transform:translateX(0px);animation:c3 16.8s linear -4.2s infinite}
+@keyframes show{0%,24.99%{opacity:1}25%,100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="panel"><rect x="1" y="1" width="1198" height="418" rx="22"/></clipPath>
+<clipPath id="line"><rect x="111.6" y="337.1" width="410.4" height="27"/></clipPath>
+<radialGradient id="au0"><stop offset="0" stop-color="#38bdf8"/><stop offset=".55" stop-color="#38bdf8" stop-opacity=".35"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient><radialGradient id="au1"><stop offset="0" stop-color="#8b5cf6"/><stop offset=".55" stop-color="#8b5cf6" stop-opacity=".35"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient><radialGradient id="au2"><stop offset="0" stop-color="#ec4899"/><stop offset=".55" stop-color="#ec4899" stop-opacity=".35"/><stop offset="1" stop-color="#ec4899" stop-opacity="0"/></radialGradient>
+<linearGradient id="shade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fbfcfe" stop-opacity="1"/><stop offset="0.34" stop-color="#fbfcfe" stop-opacity="0.92"/><stop offset="0.7" stop-color="#fbfcfe" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#0b1220" stroke-opacity="0.05"/></pattern>
+<radialGradient id="gridFade" gradientUnits="userSpaceOnUse" cx="1030" cy="420" r="744"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<mask id="gridMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="420"><rect width="1200" height="420" fill="url(#gridFade)"/></mask>
+<linearGradient id="arc" gradientUnits="userSpaceOnUse" x1="440" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#0891b2" stop-opacity="0"/><stop offset=".22" stop-color="#0891b2"/><stop offset=".6" stop-color="#7c3aed"/><stop offset="1" stop-color="#c026d3"/></linearGradient>
+<filter id="soft" filterUnits="userSpaceOnUse" x="0" y="0" width="1200" height="420"><feGaussianBlur stdDeviation="6"/></filter>
+<linearGradient id="hex" x1="0" y1="0" x2="1" y2="0"><stop offset=".74" stop-color="#0891b2"/><stop offset=".88" stop-color="#7c3aed"/><stop offset="1" stop-color="#c026d3"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="1199" height="419" rx="22.5" fill="#fbfcfe" stroke="#d8dee6"/>
+<g clip-path="url(#panel)">
+<ellipse class="blob a0" cx="900" cy="40" rx="430" ry="250" fill="url(#au0)" opacity="0.3"/><ellipse class="blob a1" cx="1140" cy="300" rx="380" ry="270" fill="url(#au1)" opacity="0.26"/><ellipse class="blob a2" cx="740" cy="440" rx="330" ry="170" fill="url(#au2)" opacity="0.18"/>
+<rect width="1200" height="420" fill="url(#grid)" mask="url(#gridMask)"/>
+<rect width="1200" height="420" fill="url(#shade)"/>
+
+<path class="arc" d="M530 700A500 500 0 0 1 1530 700" pathLength="100" stroke="url(#arc)" stroke-width="7" filter="url(#soft)" opacity=".7"/><path class="arc" d="M530 700A500 500 0 0 1 1530 700" pathLength="100" stroke="url(#arc)" stroke-width="2.2"/><path class="arc d1" d="M490 700A540 540 0 0 1 1570 700" pathLength="100" stroke="url(#arc)" stroke-width="1.3" opacity=".55"/><path class="arc d2" d="M440 700A590 590 0 0 1 1620 700" pathLength="100" stroke="url(#arc)" stroke-width="1" opacity=".3"/><path class="spark" d="M530 700A500 500 0 0 1 1530 700" pathLength="100" stroke="#ffffff" stroke-width="7" filter="url(#soft)" opacity=".9"/><path class="spark" d="M530 700A500 500 0 0 1 1530 700" pathLength="100" stroke="#ffffff" stroke-width="2.6"/><path class="spark late" d="M490 700A540 540 0 0 1 1570 700" pathLength="100" stroke="#ffffff" stroke-width="1.8" opacity=".8"/>
+</g>
+<text class="in" x="72" y="94" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="3.2" fill="#64748b">MARCEL G.  /  IT SECURITY  /  OPEN SOURCE</text>
+<text class="in i1" x="67" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="108" font-weight="800" letter-spacing="-3.5" fill="#0b1220">bifrost<tspan fill="url(#hex)">0x</tspan></text>
+<g class="in i2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" fill="#334155">
+<text x="72" y="252">Self-hosted tools for people who</text>
+<text x="72" y="287">run their own infrastructure.</text>
+</g>
+<g class="in i3">
+<rect x="72" y="328.1" width="468" height="45" rx="22.5" fill="#ffffff" stroke="#d5dce5"/>
+<text x="90" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" fill="#64748b">$</text>
+<g clip-path="url(#line)"><g class="p0"><text x="111.6" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" textLength="399.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#0e7490">webssh    </tspan><tspan fill="#334155">ssh and sftp in the browser</tspan></text><g class="c0"><rect x="111.6" y="337.1" width="421.2" height="27" fill="#ffffff"/><rect class="cursor" x="113.6" y="340.52" width="5.94" height="19.8" rx="1" fill="#0e7490"/></g></g><g class="p1"><text x="111.6" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" textLength="345.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#0e7490">varde     </tspan><tspan fill="#334155">advisories that matter</tspan></text><g class="c1"><rect x="111.6" y="337.1" width="421.2" height="27" fill="#ffffff"/><rect class="cursor" x="113.6" y="340.52" width="5.94" height="19.8" rx="1" fill="#0e7490"/></g></g><g class="p2"><text x="111.6" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" textLength="356.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#0e7490">homegrid  </tspan><tspan fill="#334155">your homelab start page</tspan></text><g class="c2"><rect x="111.6" y="337.1" width="421.2" height="27" fill="#ffffff"/><rect class="cursor" x="113.6" y="340.52" width="5.94" height="19.8" rx="1" fill="#0e7490"/></g></g><g class="p3"><text x="111.6" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" textLength="334.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#0e7490">dhcpulse  </tspan><tspan fill="#334155">dhcp changes, planned</tspan></text><g class="c3"><rect x="111.6" y="337.1" width="421.2" height="27" fill="#ffffff"/><rect class="cursor" x="113.6" y="340.52" width="5.94" height="19.8" rx="1" fill="#0e7490"/></g></g></g>
+</g>
+</svg>

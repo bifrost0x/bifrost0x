@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="t d">
+<title id="t">WebSSH</title>
+<desc id="d">WebSSH, a self-hosted SSH, files and automation workspace. A terminal session runs three commands on a saved host.</desc>
+<style>
+.halo{animation:halo 7s ease-in-out infinite}
+@keyframes halo{0%,100%{opacity:1}50%{opacity:.55}}
+.in{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}.i1{animation-delay:.1s}.i2{animation-delay:.2s}.i3{animation-delay:.32s}@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.blink{animation:blink 1.05s steps(1,end) infinite}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.l0{animation:l0 14s linear infinite}
+@keyframes l0{0%,0.64%{opacity:0}0.71%,100%{opacity:1}}
+.c0{transform:translateX(75.6px);animation:c0 14s linear infinite}
+@keyframes c0{0%{transform:translateX(0)}3.57%{transform:translateX(0);animation-timing-function:steps(9,end)}9.29%,100%{transform:translateX(75.6px)}}
+.k0{opacity:0;animation:k0 14s linear infinite}
+@keyframes k0{0%,0.64%{opacity:0}0.71%,11.43%{opacity:1}11.5%,100%{opacity:0}}
+.o1{animation:o1 14s linear infinite}
+@keyframes o1{0%,12.79%{opacity:0}12.86%,100%{opacity:1}}
+.l2{animation:l2 14s linear infinite}
+@keyframes l2{0%,18.5%{opacity:0}18.57%,100%{opacity:1}}
+.c2{transform:translateX(50.4px);animation:c2 14s linear infinite}
+@keyframes c2{0%{transform:translateX(0)}21.43%{transform:translateX(0);animation-timing-function:steps(6,end)}25.71%,100%{transform:translateX(50.4px)}}
+.k2{opacity:0;animation:k2 14s linear infinite}
+@keyframes k2{0%,18.5%{opacity:0}18.57%,27.86%{opacity:1}27.93%,100%{opacity:0}}
+.o3{animation:o3 14s linear infinite}
+@keyframes o3{0%,28.5%{opacity:0}28.57%,100%{opacity:1}}
+.l4{animation:l4 14s linear infinite}
+@keyframes l4{0%,35.64%{opacity:0}35.71%,100%{opacity:1}}
+.c4{transform:translateX(210px);animation:c4 14s linear infinite}
+@keyframes c4{0%{transform:translateX(0)}38.57%{transform:translateX(0);animation-timing-function:steps(25,end)}51.43%,100%{transform:translateX(210px)}}
+.k4{opacity:0;animation:k4 14s linear infinite}
+@keyframes k4{0%,35.64%{opacity:0}35.71%,53.57%{opacity:1}53.64%,100%{opacity:0}}
+.o5{animation:o5 14s linear infinite}
+@keyframes o5{0%,54.21%{opacity:0}54.29%,100%{opacity:1}}
+.o6{animation:o6 14s linear infinite}
+@keyframes o6{0%,58.5%{opacity:0}58.57%,100%{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="panel"><rect x="1" y="1" width="1198" height="398" rx="22"/></clipPath>
+<radialGradient id="halo" gradientUnits="userSpaceOnUse" cx="936" cy="0" r="1020"><stop offset="0" stop-color="#c6ff3d" stop-opacity=".3"/><stop offset=".5" stop-color="#c6ff3d" stop-opacity=".07"/><stop offset="1" stop-color="#c6ff3d" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c6ff3d" stop-opacity="0"/><stop offset=".5" stop-color="#c6ff3d" stop-opacity=".9"/><stop offset="1" stop-color="#c6ff3d" stop-opacity="0"/></linearGradient>
+<clipPath id="row0"><rect x="784.8" y="102" width="85.68" height="21"/></clipPath><clipPath id="row2"><rect x="784.8" y="156" width="60.48" height="21"/></clipPath><clipPath id="row4"><rect x="784.8" y="210" width="220.08" height="21"/></clipPath><filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="22"/></filter>
+</defs>
+<rect x=".5" y=".5" width="1199" height="399" rx="22.5" fill="#090c11" stroke="#1b222c"/>
+<g clip-path="url(#panel)">
+<rect width="1200" height="400" fill="url(#grid)"/>
+<rect class="halo" width="1200" height="400" fill="url(#halo)"/>
+<rect x="240" y="0" width="720" height="1.5" fill="url(#edge)"/>
+
+<g class="in"><circle cx="68" cy="66" r="4" fill="#c6ff3d"/><text x="80" y="70" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" textLength="131.3" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#aab4c0">SSH WORKSPACE</tspan></text></g>
+<g class="in i1"><g transform="translate(60 100) scale(.42)">
+<rect x="6" y="6" width="116" height="116" rx="14" fill="#06090a" stroke="#c6ff3d" stroke-width="7"/>
+<path d="m34 35 28 28-28 28" fill="none" stroke="#c6ff3d" stroke-width="9" stroke-linecap="square"/>
+<path d="M70 92h29" stroke="#c6ff3d" stroke-width="9"/>
+</g></g>
+<text class="in i1" x="130" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.8" fill="#f2f5f8">WebSSH</text>
+<g class="in i2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="25" fill="#aab4c0">
+<text x="64" y="212">Your self-hosted SSH, files and</text>
+<text x="64" y="246">automation workspace.</text>
+</g>
+<g class="in i3"><text x="64" y="330" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="400" textLength="350" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8591a0">GO  /  APACHE-2.0  /  </tspan><tspan fill="#c6ff3d">GETWEBSSH.COM</tspan></text></g>
+<g class="in i1">
+<rect x="630" y="84" width="490" height="282" rx="20" fill="#c6ff3d" opacity=".13" filter="url(#shadow)"/>
+<rect x="610" y="44" width="530" height="312" rx="14" fill="#0b0f14" stroke="#232c38"/>
+<path d="M610 80h530M748 80v276" stroke="#1a222c" fill="none"/>
+<circle cx="632" cy="62" r="5" fill="#2a3440"/><circle cx="650" cy="62" r="5" fill="#2a3440"/><circle cx="668" cy="62" r="5" fill="#2a3440"/>
+<rect x="748" y="45" width="104" height="35" fill="#111720"/>
+<path d="M748 80h104" stroke="#c6ff3d" stroke-width="1.5"/>
+<circle cx="768" cy="62" r="3.5" fill="#c6ff3d"/>
+<text x="780" y="67" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" textLength="39" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#dfe5ec">atlas</tspan></text>
+<text x="628" y="106" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" textLength="40.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#56616e">HOSTS</tspan></text>
+<rect x="620" y="121" width="118" height="28" rx="7" fill="#c6ff3d" fill-opacity=".1"/><circle cx="635" cy="135" r="3.5" fill="#c6ff3d"/><text x="648" y="140" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" textLength="39" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#f2f5f8">atlas</tspan></text><circle cx="635" cy="167" r="3.5" fill="#c6ff3d"/><text x="648" y="172" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" textLength="46.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8b96a3">nas-01</tspan></text><circle cx="635" cy="199" r="3.5" fill="#c6ff3d"/><text x="648" y="204" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" textLength="46.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8b96a3">pve-02</tspan></text><circle cx="635" cy="231" r="3.5" fill="#4b5563"/><text x="648" y="236" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" textLength="54.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8b96a3">edge-gw</tspan></text>
+<g class="l0"><text x="768" y="116" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="400" textLength="92.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#c6ff3d">$ </tspan><tspan fill="#f2f5f8">ssh atlas</tspan></text><g clip-path="url(#row0)"><g class="c0"><rect x="784.8" y="102" width="92.4" height="21" fill="#0b0f14"/><rect class="k0" x="785.8" y="104" width="7.56" height="16" rx="1" fill="#c6ff3d"/></g></g></g>
+<g class="o1"><text x="768" y="143" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="400" textLength="336" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#6b7785">host key verified  mlkem768x25519-sha256</tspan></text></g>
+<g class="l2"><text x="768" y="170" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="400" textLength="67.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#c6ff3d">$ </tspan><tspan fill="#f2f5f8">uptime</tspan></text><g clip-path="url(#row2)"><g class="c2"><rect x="784.8" y="156" width="67.2" height="21" fill="#0b0f14"/><rect class="k2" x="785.8" y="158" width="7.56" height="16" rx="1" fill="#c6ff3d"/></g></g></g>
+<g class="o3"><text x="768" y="197" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="400" textLength="310.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#c3ccd6"> 18:42 up 41 days, load average: 0.08</tspan></text></g>
+<g class="l4"><text x="768" y="224" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="400" textLength="226.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#c6ff3d">$ </tspan><tspan fill="#f2f5f8">systemctl is-active caddy</tspan></text><g clip-path="url(#row4)"><g class="c4"><rect x="784.8" y="210" width="226.8" height="21" fill="#0b0f14"/><rect class="k4" x="785.8" y="212" width="7.56" height="16" rx="1" fill="#c6ff3d"/></g></g></g>
+<g class="o5"><text x="768" y="251" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="400" textLength="50.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#c6ff3d">active</tspan></text></g>
+<g class="o6"><text x="768" y="278" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="400" textLength="8.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#c6ff3d">$</tspan></text><rect class="blink" x="784.8" y="266" width="7.56" height="16" rx="1" fill="#c6ff3d"/></g>
+</g>
+</g>
+</svg>
